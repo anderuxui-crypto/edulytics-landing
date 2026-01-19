@@ -1,0 +1,30 @@
+# Logs y Rastros
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencias (Pesado - Nunca subir)
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor y Sistema
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs
+*.njsproj
+*.sln
+*.sw?
+
+# SEGURIDAD CRÍTICA (Tus claves privadas)
+.env
+.env.production
+.env.development
