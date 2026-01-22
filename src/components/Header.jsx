@@ -29,9 +29,9 @@ export default function Header() {
                 </nav>
 
                 {/* Desktop CTA */}
-                <button className="hidden md:flex h-10 items-center justify-center rounded-lg border-2 border-[--color-primary] bg-transparent px-6 text-sm font-bold text-[--color-primary] transition-all hover:bg-[--color-primary] hover:text-white">
-                    Acceso Clientes
-                </button>
+                <a href="https://wa.me/51907658240?text=Hola,%20Andersson.%20Me%20interesa%20conocer%20m%C3%A1s%20sobre%20EduLytics%20y%20solicitar%20una%20demo." target="_blank" rel="noopener noreferrer" className="hidden md:flex h-10 items-center justify-center rounded-xl border-2 border-[--color-primary] bg-transparent px-6 text-sm font-bold text-[--color-primary] transition-all hover:bg-[--color-primary] hover:text-white">
+                    Solicitar Demo
+                </a>
 
                 {/* Mobile Menu Button */}
                 <button
@@ -68,9 +68,9 @@ export default function Header() {
                         >
                             Contacto
                         </a>
-                        <button className="h-10 items-center justify-center rounded-lg border-2 border-[--color-primary] bg-transparent px-6 text-sm font-bold text-[--color-primary] transition-all hover:bg-[--color-primary] hover:text-white">
-                            Acceso Clientes
-                        </button>
+                        <a href="https://wa.me/51907658240?text=Hola,%20Andersson.%20Me%20interesa%20conocer%20m%C3%A1s%20sobre%20EduLytics%20y%20solicitar%20una%20demo." target="_blank" rel="noopener noreferrer" className="flex h-10 items-center justify-center rounded-xl border-2 border-[--color-primary] bg-transparent px-6 text-sm font-bold text-[--color-primary] transition-all hover:bg-[--color-primary] hover:text-white">
+                            Solicitar Demo
+                        </a>
                     </nav>
                 </div>
             )}

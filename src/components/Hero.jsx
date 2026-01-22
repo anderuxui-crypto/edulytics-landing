@@ -26,10 +26,10 @@ export default function Hero() {
                     </div>
 
                     <div className="flex flex-col gap-4 sm:flex-row">
-                        <button className="group flex h-14 w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-[#fbbf24] px-8 text-base font-bold text-gray-900 shadow-lg shadow-[#fbbf24]/30 transition-all hover:-translate-y-1 hover:shadow-2xl hover:shadow-[#fbbf24]/40 hover:bg-[#f59e0b] hover:scale-105">
+                        <a href="https://wa.me/51907658240?text=Hola,%20Andersson.%20Me%20interesa%20conocer%20m%C3%A1s%20sobre%20EduLytics%20y%20solicitar%20una%20demo." target="_blank" rel="noopener noreferrer" className="group flex h-14 w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-[#fbbf24] px-8 text-base font-bold text-gray-900 shadow-lg shadow-[#fbbf24]/30 transition-all hover:-translate-y-1 hover:shadow-2xl hover:shadow-[#fbbf24]/40 hover:bg-[#f59e0b] hover:scale-105">
                             <span>Solicitar Demo por WhatsApp</span>
                             <span className="text-xl transition-transform group-hover:scale-110">📲</span>
-                        </button>
+                        </a>
                     </div>
 
                     <div className="flex items-center gap-4 text-sm font-medium text-blue-100">
@@ -50,7 +50,7 @@ export default function Hero() {
                         {/* Image Placeholder for Director */}
                         <div
                             className="absolute inset-0 bg-cover bg-center"
-                            style={{ backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuBFXz3e6ot7Dn8TVU6g9kw2-Zn2y78Ahv2kO_QJYg4frFiwN8OAOIxjmlkZDtWhvFxwkxOUnjPSAfB7aBpzqego9f7U_j3XSVK22AjzjHrvLtZ8H92SFmMpG7XQZMCFXqjpcdYvTuhlHTRPjHVY8eVk38J0zJsweDaBYZDFnvDCnhTXVkvlBeYOf6Ydwwj8SsvkKGaJD6spKNpw5zzz511ag-pceDG30CwkBcxCx7GwnK6N2hj8uWaOk3dgeXdGMIpe4yWKCbj6VG_c')" }}
+                            style={{ backgroundImage: "url('/images/hero_image.png')" }}
                         ></div>
 
                         {/* Floating Badge Overlay */}

@@ -12,7 +12,7 @@ export default function DashboardPreview() {
                             <div className="relative aspect-video w-full overflow-hidden rounded-lg bg-gray-100">
                                 <div
                                     className="absolute inset-0 bg-cover bg-top transition-transform duration-700 group-hover:scale-105"
-                                    style={{ backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuCI3hQDOupWNgRagyfju-OAwJpdIDmS1h1kPUnq4a5u94h1i_WJ0XN-Jlj7q7S7gUMU2SAvNRh_bzN2jCPF1bn4Z_NiEfHHLgFUQ-R06dzmnVRGywrTLskYn-8TGrvjCsN78YywK03N9iVHQ6cd-shwbpFl9pKViFYzYcrDyNBSNNkV-AsDjoJeBjtZUFYKSKHTSvkQJU6Mxo0-2eCR_CFI9y50bu9aW__aoNAdThdqBDg3c_rBvYrdQNQI8S71ZF_CXEMuJUQXAlgH')" }}
+                                    style={{ backgroundImage: "url('/images/student_dashboard.png')" }}
                                 ></div>
                             </div>
                         </div>
@@ -65,7 +65,7 @@ export default function DashboardPreview() {
                             <div className="relative aspect-video w-full overflow-hidden rounded-lg bg-gray-100">
                                 <div
                                     className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
-                                    style={{ backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuBdK8K4tJmvEfftKPg1MQQPDrP9bjRhllhVi3ye9r77OaDIe6mY9nRGNyRMS8mBIXRy-0Nq5SufmLWfsVj7UNN_XKAvRPo1Ai_O1XH6ckExt2GtHUIjg8oPCORPA32GBaTQDz4qHnnwn1PjMOaW8J-xWFSUcPC3XdsQoZz5A49gGTivFkdILwI4XltRmnWj8nSZDjZk3xOKo6HxkJOm8DZ1C8peHVOJNL3HQyWmt9ceG6O0oQvkyVFED0QcqbzW5CcqnCXEuvy_LrqL')" }}
+                                    style={{ backgroundImage: "url('/images/admin_dashboard.png')" }}
                                 ></div>
                             </div>
                         </div>

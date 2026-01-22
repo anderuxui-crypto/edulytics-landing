@@ -10,10 +10,10 @@ export default function Footer() {
                 <p className="mb-10 text-lg text-blue-100 max-w-2xl">
                     Únase a más de 500 instituciones educativas que ya han modernizado sus procesos con EduLytics.
                 </p>
-                <button className="group relative flex h-16 items-center justify-center gap-3 rounded-full bg-[--color-accent] px-8 text-lg font-bold text-gray-900 shadow-xl transition-all hover:scale-105 hover:bg-[#f8c055]">
+                <a href="https://wa.me/51907658240?text=Hola,%20Andersson.%20Me%20interesa%20conocer%20m%C3%A1s%20sobre%20EduLytics%20y%20solicitar%20una%20demo." target="_blank" rel="noopener noreferrer" className="group relative flex h-16 items-center justify-center gap-3 rounded-xl bg-[#fbbf24] px-8 text-lg font-bold text-gray-900 shadow-xl shadow-[#fbbf24]/30 transition-all hover:scale-105 hover:bg-[#f59e0b]">
                     <Calendar className="h-6 w-6" />
                     <span>Agendar Demo por WhatsApp Ahora</span>
-                </button>
+                </a>
 
                 <div className="mt-16 flex flex-col gap-8 w-full border-t border-white/20 pt-8 sm:flex-row sm:justify-between sm:items-center text-sm text-blue-100">
                     <div className="flex gap-6 justify-center sm:justify-start">
