@@ -5,7 +5,7 @@ export default function Features() {
         <section className="bg-white py-24" id="soluciones">
             <div className="mx-auto flex max-w-[1280px] flex-col gap-16 px-6 lg:px-10">
                 <div className="text-center max-w-3xl mx-auto">
-                    <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl">Soluciones Integrales</h2>
+                    <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl">Soluciones Rapidas</h2>
                     <p className="mt-4 text-lg text-gray-500">
                         Herramientas diseñadas específicamente para optimizar cada aspecto de su escuela, desde la admisión hasta la graduación.
                     </p>
